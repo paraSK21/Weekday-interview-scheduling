@@ -1,0 +1,17 @@
+{
+  "name": "weekday-interview-assignment",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Interview scheduling automation with MailerSend",
+  "scripts": {
+    "step1": "node scripts/1_clean_and_split.js",
+    "step2": "node scripts/2_send_emails.js",
+    "step3": "node scripts/3_calculate_tat.js",
+    "all": "npm run step1 && npm run step2 && npm run step3"
+  },
+  "dependencies": {
+    "csv-parser": "^3.0.0",
+    "json2csv": "^5.0.7",
+    "node-fetch": "^3.3.2"
+  }
+}
